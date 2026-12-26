@@ -19,7 +19,7 @@ document.getElementById("contactForm").addEventListener("submit", event => {
     "\n\nMessage:\n" + data.get("message")
   );
   // Replace this placeholder with your preferred business email.
- window.location.href = "mailto:YOUR_EMAIL@example.com?subject=" + subject + "&body=" + body;
+ window.location.href = "mailto:Dineshtoyss@gmail.com?subject=" + subject + "&body=" + body;
   document.getElementById("formNote").textContent =
     "Your email application should open. Update YOUR_EMAIL@example.com in script.js with your business email.";
 });
