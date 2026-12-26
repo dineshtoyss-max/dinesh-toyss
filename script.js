@@ -36,12 +36,14 @@ document.getElementById("contactForm").addEventListener("submit", event => {
     "\n\nMessage:\n" + message
   );
 
-  const mailtoLink =
-    "mailto:Dineshtoyss@gmail.com?subject=" +
-    subject + "&body=" + body;
+const gmailLink =
+  "https://mail.google.com/mail/?view=cm&fs=1" +
+  "&to=Dineshtoyss@gmail.com" +
+  "&su=" + subject +
+  "&body=" + body;
 
-  document.getElementById("formNote").textContent =
-    "Opening your email application...";
+document.getElementById("formNote").textContent =
+  "Opening Gmail...";
 
-  window.location.href = mailtoLink;
+window.location.href = gmailLink;
 });
