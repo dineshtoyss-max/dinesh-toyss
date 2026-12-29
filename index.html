@@ -3,235 +3,128 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Dinesh Toyss - STEM Toys, Robotics Kits, DIY Science, 3D Printing and School Innovation Labs.">
+  <meta name="description" content="Dinesh Toyss - Learn, make and innovate with STEM projects, robotics, DIY science and 3D printing.">
   <title>DINESH TOYSS | Learn • Make • Innovate</title>
   <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Dinesh Toyss home">
+      <span class="brand-mark">DT</span>
+      <span><strong>DINESH TOYSS</strong><small>LEARN · MAKE · INNOVATE</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a href="#home">Home</a>
+<a href="#explore">Explore</a>
+<a href="#projects">Projects</a>
+<a href="#gallery">Gallery</a>
+      <a href="#workshops">Workshops</a><a href="#about">About</a><a class="nav-cta" href="#contact">Contact</a>
+    </nav>
+  </header>
 
-<header class="site-header">
-  <a class="brand" href="#home">
-    <span class="brand-mark">DT</span>
-    <span>
-      <strong>DINESH TOYSS</strong>
-      <small>LEARN · MAKE · INNOVATE</small>
-    </span>
-  </a>
-
-  <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-
-  <nav class="nav">
-    <a href="#products">Products</a>
-    <a href="#services">Services</a>
-    <a href="#school-labs">School Labs</a>
-    <a class="nav-cta" href="#contact">Contact</a>
-  </nav>
-</header>
-
-<main>
-
-  <!-- HOME -->
-  <section class="hero" id="home">
-    <div class="hero-copy">
-      <p class="eyebrow">WELCOME TO DINESH TOYSS</p>
-      <h1>Learn. Make.<br><span>Innovate.</span></h1>
-
-      <p class="hero-text">
-        Discover STEM Toys, Robotics Kits, DIY Science,
-        3D Printing and hands-on learning solutions.
-        Turn your ideas into reality with Dinesh Toyss.
-      </p>
-
-      <div class="hero-actions">
-        <a class="button primary" href="#products">Explore Products →</a>
-        <a class="button secondary" href="#services">Our Services →</a>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">A WORLD OF HANDS-ON LEARNING</p>
+        <h1>Curiosity turns<br><span>ideas into inventions.</span></h1>
+        <p class="hero-text">Explore science, robotics, creative making and practical STEM projects. Learn by doing, experiment with confidence and bring your ideas to life.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#explore">Explore learning</a>
+          <a class="button secondary" href="#projects">View projects ↗</a>
+        </div>
+        <div class="hero-note"><span class="dot"></span> For curious students, educators and makers</div>
       </div>
-
-      <div class="hero-note">
-        <span class="dot"></span>
-        STEM Products | Robotics | Innovation | School Labs
+      <div class="hero-art" aria-label="Illustration of a creative robotics workbench">
+        <div class="art-glow"></div>
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="robot">
+          <div class="antenna"></div><div class="robot-head"><i></i><i></i><b></b></div>
+          <div class="robot-neck"></div><div class="robot-body"><span>DT</span></div>
+          <div class="robot-arm left"></div><div class="robot-arm right"></div>
+          <div class="robot-leg left"></div><div class="robot-leg right"></div>
+        </div>
+        <div class="float-card card-code"><span class="mini-icon">⌘</span><b>CODE</b><small>Think · Test · Improve</small></div>
+        <div class="float-card card-build"><span class="mini-icon orange">⚙</span><b>BUILD</b><small>Make it real</small></div>
+        <div class="spark spark-a">✦</div><div class="spark spark-b">✳</div>
       </div>
-    </div>
+    </section>
 
-    <div class="hero-art">
-      <img
-        src="images/STEM%20Models/STEM%20Models%201.JPG"
-        alt="Dinesh Toyss STEM Models"
-        style="width:100%; height:100%; min-height:350px; object-fit:cover; border-radius:20px;"
-      >
-    </div>
-  </section>
+    <section class="trust-strip">
+      <span>DISCOVER</span><i></i><span>EXPERIMENT</span><i></i><span>CREATE</span><i></i><span>SHARE</span>
+    </section>
 
-  <section class="trust-strip">
-    <span>DISCOVER</span><i></i>
-    <span>EXPERIMENT</span><i></i>
-    <span>CREATE</span><i></i>
-    <span>SHARE</span>
-  </section>
-
-  <!-- 1. PRODUCTS -->
-  <section class="section" id="products">
-    <div class="section-heading">
-      <div>
-        <p class="eyebrow">OUR PRODUCTS</p>
-        <h2>Explore our creations.</h2>
+    <section class="section" id="explore">
+      <div class="section-heading">
+        <div><p class="eyebrow">LEARNING PATHS</p><h2>Explore what you can create.</h2></div>
+        <p>From your first circuit to a working prototype, find a place to begin.</p>
       </div>
-      <p>Creative learning products designed to inspire young innovators.</p>
-    </div>
-
-    <div class="category-grid">
-      <div class="category-card orange">
-        <h3>STEM Toys & Models</h3>
-        <p>Educational toys, puzzles and creative learning models.</p>
-        <a class="text-link" href="#contact">Enquire Now ↗</a>
+      <div class="category-grid">
+        <a class="category-card purple" href="#projects"><span class="category-icon">⌁</span><small>01 / ELECTRONICS</small><h3>Robotics & Arduino</h3><p>Build circuits, program microcontrollers and make robots move.</p><b>Explore topic ↗</b></a>
+        <a class="category-card orange" href="#projects"><span class="category-icon">✳</span><small>02 / DISCOVERY</small><h3>Science & DIY</h3><p>Try simple experiments and understand the science around you.</p><b>Explore topic ↗</b></a>
+        <a class="category-card blue" href="#projects"><span class="category-icon">⬡</span><small>03 / DIGITAL MAKING</small><h3>3D Printing & Design</h3><p>Turn digital designs into useful models and prototypes.</p><b>Explore topic ↗</b></a>
+        <a class="category-card green" href="#projects"><span class="category-icon">◇</span><small>04 / CREATIVE THINKING</small><h3>Puzzles & Math</h3><p>Explore patterns, logic, geometry and hands-on challenges.</p><b>Explore topic ↗</b></a>
       </div>
-
-      <div class="category-card purple">
-        <h3>Robotics Kits</h3>
-        <p>Robotics, Arduino, electronics and DIY project kits.</p>
-        <a class="text-link" href="#contact">Enquire Now ↗</a>
-      </div>
-
-      <div class="category-card blue">
-        <h3>3D Printing</h3>
-        <p>3D printed models, prototypes and custom designs.</p>
-        <a class="text-link" href="#contact">Enquire Now ↗</a>
-      </div>
-
-      <div class="category-card green">
-        <h3>DIY Science Kits</h3>
-        <p>Hands-on science experiments and activity kits.</p>
-        <a class="text-link" href="#contact">Enquire Now ↗</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- 2. SERVICES -->
-  <section class="section" id="services">
-    <div class="section-heading">
-      <div>
-        <p class="eyebrow">WHAT WE DO</p>
-        <h2>Our Innovation Services.</h2>
-      </div>
-      <p>Practical learning and creative solutions for schools, students and innovators.</p>
-    </div>
-
-    <div class="category-grid">
-      <div class="category-card purple">
-        <h3>STEM Workshops</h3>
-        <p>Interactive science, mathematics and hands-on learning workshops.</p>
-        <a class="text-link" href="#contact">Enquire Now ↗</a>
-      </div>
-
-      <div class="category-card orange">
-        <h3>Robotics Training</h3>
-        <p>Arduino, robotics, electronics and coding sessions.</p>
-        <a class="text-link" href="#contact">Enquire Now ↗</a>
-      </div>
-
-      <div class="category-card blue">
-        <h3>3D Design & Printing</h3>
-        <p>CAD designing, 3D printing and custom model making.</p>
-        <a class="text-link" href="#contact">Enquire Now ↗</a>
-      </div>
-
-      <div class="category-card green">
-        <h3>Prototype Development</h3>
-        <p>Product design, innovation, automation and custom prototypes.</p>
-        <a class="text-link" href="#contact">Enquire Now ↗</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- 3. SCHOOL LABS -->
-  <section class="section" id="school-labs">
-    <div class="section-heading">
-      <div>
-        <p class="eyebrow">SCHOOL INNOVATION</p>
-        <h2>Build your school's innovation lab.</h2>
-      </div>
-      <p>Complete hands-on learning solutions for schools and educational institutions.</p>
-    </div>
-
-    <div class="category-grid">
-      <div class="category-card orange">
-        <h3>Atal Tinkering Lab</h3>
-        <p>Robotics, electronics, sensors, IoT and prototyping equipment.</p>
-        <a class="text-link" href="#contact">Enquire Now ↗</a>
-      </div>
-
-      <div class="category-card purple">
-        <h3>STEM & Science Lab</h3>
-        <p>Practical science models, experiments and educational kits.</p>
-        <a class="text-link" href="#contact">Enquire Now ↗</a>
-      </div>
-
-      <div class="category-card blue">
-        <h3>Mathematics Lab</h3>
-        <p>Interactive mathematics models, puzzles and learning tools.</p>
-        <a class="text-link" href="#contact">Enquire Now ↗</a>
-      </div>
-
-      <div class="category-card green">
-        <h3>Robotics & Innovation Lab</h3>
-        <p>Creative making, coding, robotics and innovation activities.</p>
-        <a class="text-link" href="#contact">Enquire Now ↗</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- 4. CONTACT -->
-  <section class="contact-section" id="contact">
+    </section>
+   
+<section class="section" id="gallery">
+  <div class="section-heading">
     <div>
-      <p class="eyebrow">HAVE AN IDEA?</p>
-      <h2>Let's make something<br><span>amazing together.</span></h2>
-      <p>
-        Have a question, want to order products, arrange a workshop
-        or build a school lab? Get in touch.
-      </p>
+      <p class="eyebrow">OUR WORK</p>
+      <h2>Ideas brought to life.</h2>
+    </div>
+    <p>A glimpse of our STEM models and hands-on school workshops.</p>
+  </div>
+
+  <div class="category-grid">
+    <div class="category-card">
+      <img src="https://dineshtoyss-max.github.io/dinesh-toyss/images/STEM%20Models/1.JPG"
+           alt="STEM Models"
+           style="width:100%; height:220px; object-fit:cover; border-radius:12px;">
+      <h3>STEM Models</h3>
+      <p>Creative educational models and learning activities.</p>
     </div>
 
-    <form class="contact-form" id="contactForm">
-      <label>
-        Your name
-        <input name="name" required placeholder="Enter your name">
-      </label>
+    <div class="category-card">
+      <img src="images/School Workshops/School Workshops 1.jpeg"
+           alt="School Workshops"
+           style="width:100%; height:220px; object-fit:cover; border-radius:12px;">
+      <h3>School Workshops</h3>
+      <p>Hands-on STEM learning experiences for students.</p>
+    </div>
+  </div>
+</section>
 
-      <label>
-        Email address
-        <input name="email" type="email" required placeholder="you@example.com">
-      </label>
+    <section class="feature-band" id="projects">
+      <div class="feature-visual"><div class="circuit-board"><span class="chip">DIY<br>LAB</span><i class="node n1"></i><i class="node n2"></i><i class="node n3"></i><i class="trace t1"></i><i class="trace t2"></i><i class="trace t3"></i></div><span class="visual-label">IDEA → PROTOTYPE</span></div>
+      <div class="feature-copy"><p class="eyebrow">LEARN THROUGH MAKING</p><h2>Small experiments.<br><span>Big possibilities.</span></h2><p>Follow practical project guides designed to make learning active and enjoyable. Start with simple materials, understand how things work, then customise your creation.</p><ul><li>Beginner-friendly project explanations</li><li>Materials lists and step-by-step guidance</li><li>Ideas to modify, test and improve</li></ul><a class="text-link" href="#contact">Suggest a project <span>↗</span></a></div>
+    </section>
 
-      <label>
-        How can we help?
-        <textarea name="message" rows="4" required placeholder="Tell us about your requirement..."></textarea>
-      </label>
+    <section class="section workshop-section" id="workshops">
+      <div class="section-heading"><div><p class="eyebrow">LEARNING TOGETHER</p><h2>Make, explore and grow.</h2></div><p>Hands-on learning experiences for schools, educators and young innovators.</p></div>
+      <div class="workshop-grid">
+        <article class="workshop-card"><div class="workshop-number">01</div><div><h3>STEM Workshops</h3><p>Interactive science, maths and engineering activities.</p></div></article>
+        <article class="workshop-card"><div class="workshop-number">02</div><div><h3>Robotics Sessions</h3><p>Build and code robots while learning electronics.</p></div></article>
+        <article class="workshop-card"><div class="workshop-number">03</div><div><h3>Innovation & Prototyping</h3><p>Shape ideas into models through design and making.</p></div></article>
+      </div>
+    </section>
 
-      <button class="button primary" type="submit">Prepare message ↗</button>
+    <section class="about-band" id="about"><div><p class="eyebrow">ABOUT DINESH TOYSS</p><h2>Making learning<br>more <span>hands-on.</span></h2></div><p>Dinesh Toyss is an educational platform for curious minds. Our goal is to encourage creativity, practical problem-solving and innovation through STEM activities, projects and learning resources.<br><br><strong>Powered by DND TECHBOX</strong></p></section>
 
-      <p class="form-note" id="formNote">
-        This form prepares an email in your email application.
-        It does not store submissions.
-      </p>
-    </form>
-  </section>
+    <section class="contact-section" id="contact"><div><p class="eyebrow">HAVE AN IDEA?</p><h2>Let's make something<br><span>amazing together.</span></h2><p>Have a question, want a workshop, or would like to share a project idea? Get in touch.</p></div>
+      <form class="contact-form" id="contactForm">
+        <label>Your name<input name="name" required placeholder="Enter your name"></label>
+        <label>Email address<input name="email" type="email" required placeholder="you@example.com"></label>
+        <label>How can we help?<textarea name="message" rows="4" required placeholder="Tell us about your idea..."></textarea></label>
+        <button class="button primary" type="submit">Prepare message ↗</button>
+        <p class="form-note" id="formNote">This demo form prepares an email in your email application. It does not store submissions.</p>
+      </form>
+    </section>
+  </main>
 
-</main>
-
-<footer>
-  <a class="brand footer-brand" href="#home">
-    <span class="brand-mark">DT</span>
-    <span>
-      <strong>DINESH TOYSS</strong>
-      <small>LEARN · MAKE · INNOVATE</small>
-    </span>
-  </a>
-
-  <p>© <span id="year"></span> Dinesh Toyss. Powered by DND TECHBOX.</p>
-  <a href="#home">Back to top ↑</a>
-</footer>
-
-<script src="script.js"></script>
+  <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">DT</span><span><strong>DINESH TOYSS</strong><small>LEARN · MAKE · INNOVATE</small></span></a><p>© <span id="year"></span> Dinesh Toyss. Powered by DND TECHBOX.</p><a href="#home">Back to top ↑</a></footer>
+  <script src="script.js"></script>
 </body>
 </html>
+
+
